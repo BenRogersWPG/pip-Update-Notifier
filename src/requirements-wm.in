@@ -1,6 +1,6 @@
 PyGithub==2.10.0
 selenium==4.54.0
-packaging==26.3
+packaging==26.4
 beautifulsoup4==4.15.0
 pysocks==1.7.1
 pycparser==3.12
