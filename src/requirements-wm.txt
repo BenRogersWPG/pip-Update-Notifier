@@ -603,9 +603,9 @@ pycparser==3.12 \
     # via
     #   -r requirements-wm.in
     #   cffi
-pygithub==2.10.0 \
-    --hash=sha256:192ada2a76e4afc7d6b37e500c9bfeba1731e6506697445a5ba1c4af8bf0b924 \
-    --hash=sha256:90ff24ef1cd1bd57124c2a3869cafee9d7b066909129ecdaba2c2d1903bc118d
+pygithub==2.11.0 \
+    --hash=sha256:0e6889aacd0eafc1dae4bf704bd6fa00710ff3070bf554ba69b6c4ff2c964a89 \
+    --hash=sha256:84b8c0d7adcf3097d314f6bd1859621c24f1950199574840705fdb957ad9ca10
     # via -r requirements-wm.in
 pyjwt[crypto]==2.15.0 \
     --hash=sha256:7a3742debf6b879e912dbb9819ceec1594be812452b78c5f2e2dfc56564954f8 \
