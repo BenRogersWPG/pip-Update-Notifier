@@ -2,3 +2,4 @@
 #   nameOfPackage==currentVersion
 #   similar to the valid entry below:
 requests==2.34.2
+uv==0.13.12
