@@ -9,7 +9,7 @@ lxml==6.2.1
 lxml-html-clean==0.4.7
 PyYAML==6.0.4
 certifi==2026.11.20
-eyed3==0.9.9
+eyed3==0.9.10
 mutagen==1.48.1
 praw==8.0.3
 requests==2.34.2
