@@ -1,5 +1,5 @@
 PyGithub==2.11.0
-selenium==4.54.0
+selenium==4.55.0
 packaging==26.4
 beautifulsoup4==4.15.0
 pysocks==1.7.1
