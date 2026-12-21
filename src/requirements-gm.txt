@@ -302,9 +302,9 @@ deprecation==2.1.0 \
     --hash=sha256:72b3bde64e5d778694b0cf68178aed03d15e15477116add3fb773e581f9518ff \
     --hash=sha256:a10811591210e1fb0e768a8c25517cabeabcba6f0bf96564f8ff45189f90b14a
     # via eyed3
-eyed3==0.9.10 \
-    --hash=sha256:829e92f22789259ebf91421374ae61033a03b8b2c4534d6d1b1d056059067dd1 \
-    --hash=sha256:a836221b7335a0a358cc3b5d8c400f4f8eabab1fef31cc6eec4fa4071af961f6
+eyed3==0.9.11 \
+    --hash=sha256:6167b2938cfdfec89273eb8cf7d4fe7dee9cdeb8cf6bb8a5274b632bc0fb9865 \
+    --hash=sha256:da84a1a1998090a2fbb2fa5b396b97530b12093e537174f83121bd713a7df827
     # via -r requirements-gm.in
 feedparser==6.0.12 \
     --hash=sha256:64f76ce90ae3e8ef5d1ede0f8d3b50ce26bcce71dd8ae5e82b1cd2d4a5f94228 \
