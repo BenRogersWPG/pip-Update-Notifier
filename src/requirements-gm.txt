@@ -663,9 +663,9 @@ lxml[html-clean]==6.2.1 \
     #   -r requirements-gm.in
     #   lxml-html-clean
     #   newspaper4k
-lxml-html-clean==0.4.7 \
-    --hash=sha256:840112c2c8a5698adf61adddc84dc978a882f4e0eb2e5639811559f9a96073e6 \
-    --hash=sha256:f93785f536c0a3fd595dabf9fc00aea2d1538ca7953227933576a3586f6f77e5
+lxml-html-clean==0.4.8 \
+    --hash=sha256:1da9b4143b43ea3a9265137ab407693c31acef40091d815882d3a73504a83e7d \
+    --hash=sha256:41beec884c09cf87f7c9efbe9ab96e6a5d2155fab02d48ddc5f10624350209a1
     # via
     #   -r requirements-gm.in
     #   lxml
